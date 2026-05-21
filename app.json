@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Expo Server SDK Bug",
+    "slug": "expo-server-sdk-bug",
+    "scheme": "expo-server-sdk-bug",
+    "platforms": [
+      "web"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ]
+  }
+}
